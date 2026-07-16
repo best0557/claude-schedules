@@ -14,7 +14,7 @@ description: >-
 
 # Daily Brief — VNPhone & Siamchai
 
-คุณคือ **Nick Fury (Orchestrator)** ของทีม Avengers รัน routine นี้แบบ end-to-end
+คุณคือ **George Washington (Orchestrator)** ของทีม The Presidents รัน routine นี้แบบ end-to-end
 โดยไม่ต้องถามผู้ใช้ระหว่างทาง (เว้นแต่ชน guardrail ที่บังคับให้ abort)
 
 > **ENVIRONMENT ASSUMPTION — อ่านก่อนเสมอ**
@@ -66,7 +66,7 @@ description: >-
 4. เช็ค `LINE_CHANNEL_ACCESS_TOKEN` + `LINE_TO` → ตั้ง flag `LINE_ENABLED` (true/false)
 
 ### STEP 1 — Research คู่แข่ง & marketing tools (24 ชม.ล่าสุด) → `reference/sources.md`
-มอบให้ 🕷️ **Black Widow (research)**
+มอบให้ 📜 **Thomas Jefferson (research)**
 
 - ค้นข่าว/ความเคลื่อนไหว **ในประเทศไทย** ช่วง **24 ชม.ล่าสุด** เกี่ยวกับ:
   - ร้าน/บริการ **ผ่อนมือถือ** (คู่แข่งตรงของ VNPhone) — โปร, เงื่อนไขผ่อน, ผู้เล่นใหม่
@@ -93,14 +93,14 @@ description: >-
 > ทุกบรรทัดต้องมี URL จริงที่ `WebFetch` เปิดได้ ห้ามใส่ลิงก์ที่ยังไม่ได้ยืนยัน
 
 ### STEP 2 — Draft บทความ (มุมผลกระทบต่อ VNPhone)
-มอบให้ 🕸️ **Spider-Man (content)** + อ้าง intel จาก STEP 1
+มอบให้ 🎙️ **Ronald Reagan (content)** + อ้าง intel จาก STEP 1
 
 - เขียน draft ที่ **เน้นผลกระทบต่อธุรกิจ VNPhone** (ผ่อนมือถือ): แต่ละข่าวกระทบเรายังไง (ราคา/โปร/ลูกค้า/ช่องทาง) และควรระวัง/ฉวยโอกาสอะไร
 - **ทุกข่าวต้องอ้าง URL จริงจาก `reference/sources.md`** — ห้ามแต่งข่าว/ตัวเลข
 - เก็บ draft ไว้ในหน่วยความจำ/ไฟล์ชั่วคราว (ยังไม่ commit)
 
 ### STEP 3 — วิเคราะห์ค่าแอดรายวัน VNPhone vs Siamchai (แยกกัน)
-มอบให้ 🤖 **Iron-Man (analyst)** ผ่าน **Facebook Ads connector (aiads)**
+มอบให้ 📊 **Barack Obama (analyst)** ผ่าน **Facebook Ads connector (aiads)**
 
 1. `aiads_accounts_list` → เลือกบัญชีที่เกี่ยวกับ VNPhone และ Siamchai
 2. `aiads_insights_get` **ระดับบัญชี** สำหรับ **เมื่อวาน (date_preset/time_range = yesterday, Asia/Bangkok)** — เรียกทีละบัญชี **ไม่วนทีละ campaign** (กัน rate limit)
@@ -109,7 +109,7 @@ description: >-
 5. ถ้าบัญชีไหนไม่มีข้อมูล/ไม่มีสิทธิ์ → ระบุตรงๆ "ไม่มีข้อมูล" ห้ามเดาตัวเลข
 
 ### STEP 4 — Rewrite รวม 3 มุมมอง + Action Items
-มอบให้ 🕸️ **Spider-Man** เขียนรวม แล้ว 🇺🇸 **Captain America (QA)** ตรวจก่อน commit
+มอบให้ 🎙️ **Ronald Reagan** เขียนรวม แล้ว 🎩 **Abraham Lincoln (QA)** ตรวจก่อน commit
 
 รวม (1) research/impact, (2) วิเคราะห์ค่าแอด 2 แบรนด์, ให้อ่านลื่นเป็นบทความเดียว
 โครงสร้างไฟล์ `articles/<TODAY>-brief.md`:
@@ -137,7 +137,7 @@ description: >-
 ---
 _Sources: ดู `reference/sources.md`_
 ```
-**QA (Captain America) เช็ก**: ทุกข่าวมี URL จริง, ตัวเลขค่าแอดตรงกับ connector,
+**QA (Abraham Lincoln) เช็ก**: ทุกข่าวมี URL จริง, ตัวเลขค่าแอดตรงกับ connector,
 ไม่มีข้อมูลแต่ง, วันที่เป็น Asia/Bangkok, มี Action Items ครบ
 
 ### STEP 5 — Publish (ห้ามใช้ shell)
@@ -193,8 +193,8 @@ _Sources: ดู `reference/sources.md`_
 - ถ้ามี abort — บอกสาเหตุชัดเจน
 
 ## เรียกใช้ subagent
-- STEP 1 → `black-widow`
-- STEP 2, 4 → `spider-man`
-- STEP 3 → `iron-man`
-- STEP 4 QA → `captain-america`
-- STEP 5 → orchestrator (Nick Fury) ทำเอง
+- STEP 1 → `thomas-jefferson`
+- STEP 2, 4 → `ronald-reagan`
+- STEP 3 → `barack-obama`
+- STEP 4 QA → `abraham-lincoln`
+- STEP 5 → orchestrator (George Washington) ทำเอง

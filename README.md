@@ -4,7 +4,7 @@ Repo นี้เก็บ **Claude Skill** ชื่อ `daily-brief` ที่
 (remote sandbox — ไม่มี Bash/shell/git CLI) เพื่อสร้าง "brief ข่าวกรองคู่แข่ง + ค่าแอดรายวัน"
 ของ 2 แบรนด์: **VNPhone** (ผ่อนมือถือ) และ **Siamchai** (เครื่องใช้ไฟฟ้า)
 
-ทีมทำงานสไตล์ Avengers multi-agent (Nick Fury orchestrate → Black Widow / Spider-Man / Iron-Man / Captain America)
+ทีมทำงานสไตล์ US Presidents multi-agent (George Washington orchestrate → Thomas Jefferson / Ronald Reagan / Barack Obama / Abraham Lincoln)
 
 ## Skill ทำอะไร (5 ขั้น)
 
