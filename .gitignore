@@ -1,0 +1,19 @@
+# Secrets — ห้าม commit เด็ดขาด
+.env
+.env.local
+*.local
+
+# Logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / tooling (เผื่ออนาคต — routine เองไม่ใช้)
+node_modules/
+__pycache__/
+*.pyc
