@@ -1,26 +1,29 @@
-# Sources — 2026-07-16 (Asia/Bangkok)
-> Research window: ตั้งใจ 24h แต่ไม่พบชิ้นตรงหมวด จึงขยายเป็น 72h และรายงานชิ้น ~8-10 วันที่เกี่ยวข้องสุด (ระบุอายุกำกับทุกชิ้น)
-> ⚠️ ไม่พบข่าวคู่แข่ง "ผ่อนมือถือ/ผ่อนเครื่องใช้ไฟฟ้า" ที่เผยแพร่ใหม่ภายใน 24-72 ชม.
+# Sources — 2026-12-07 (Asia/Bangkok)
+> Research window: ตั้งใจ 24 ชม. → **ขยายเป็นบริบทล่าสุดที่หาได้** เพราะไม่พบข่าวผ่อนมือถือ/เครื่องใช้ไฟฟ้าที่ลงวันที่ 6–7 ธ.ค. 2569 จากแหล่งที่เชื่อถือได้
+>
+> ⚠️ **ข้อจำกัดการยืนยันรอบนี้:** WebFetch เปิดเว็บข่าวไม่ได้ (network policy ของ session บล็อก DNS เช่น posttoday.com, naewna.com, socialbee.com) — ทุก URL ด้านล่างมาจากผลค้นหา WebSearch (มีอยู่จริงใน index) แต่ **ยังไม่ได้เปิดอ่านต้นฉบับเต็ม** วันที่ที่ไม่ได้ยืนยันระบุว่า "ไม่ยืนยันวันที่"
 
 ## ผ่อนมือถือ (VNPhone competitors)
-- ไม่พบข่าว/แคมเปญใหม่ภายใน 24-72 ชม. — ชิ้นเกี่ยวข้องที่ใหม่สุด (นอกกรอบ) ด้านล่าง:
-- [Samsung เปิดลงทะเบียนจอง The New Galaxy](https://www.appdisqus.com/samsung-the-new-galaxy-registration-unpacked-2026/) — appdisqus, เผยแพร่ 8 ก.ค. 2569 (~8 วัน), ลงทะเบียน 8-22 ก.ค. รับสิทธิ์รวมสูงสุด 11,090 บาท, Unpacked 22 ก.ค.
-- [มือถือพับ Samsung รุ่นใหม่เปิดตัว 22 ก.ค.](https://www.sanook.com/hitech/1626322/) — Sanook Hitech, เผยแพร่ 8 ก.ค. 2569 (~8 วัน)
-- [ผ่อนมือถือ 0% ปี 2026 ไม่มีบัตรเครดิตก็จัดเครื่องได้ (KTC PROUD)](https://www.brighttv.co.th/news/social/phone-ktcproud) — BrightTV, เผยแพร่ 3 ก.ค. 2569 (~13 วัน)
-- [ผ่อน 0% 4 เดือน + 0.99% 48 เดือน ที่ Power Buy (บัตร AEON)](https://www.aeon.co.th/aeon/promotions/power-buy-2026) — AEON, หน้าโปร evergreen, แคมเปญ 1 มี.ค.–31 ธ.ค. 2569
+- [SCAP รุกสินเชื่อมือถือ Locked Phone เปิดระบบอนุมัติออโต้ ปักธงเบอร์ 1 สินเชื่อมือถือใน 2 ปี](https://www.posttoday.com/business/745769) — โพสต์ทูเดย์, ไม่ยืนยันวันที่ (เนื้อหาอ้าง "แผนครึ่งปีหลัง") — SCAP (ศรีสวัสดิ์) ผนึก Xiaomi ทำระบบอนุมัติสินเชื่อมือถืออัตโนมัติผ่านร้านตัวแทนทั่วประเทศ ตั้งเป้าผู้นำตลาดใน 2 ปี
+- [SCAP ปรับแผนครึ่งปีหลังรุกสินเชื่อ Locked Phone ผนึก Xiaomi ชู AI อนุมัติออโต้](https://www.infoquest.co.th/?p=618849) — InfoQuest, ไม่ยืนยันวันที่ — เป้าลดต้นทุน คุม NPL; อ้างตลาดมือถือ >17 ล้านเครื่อง/ปี และราคาเครื่องสูงขึ้นจากต้นทุนชิป
+- [SCAP เร่งปั้น Locked Phone จับมือ Xiaomi ตั้งเป้าขึ้นผู้นำตลาด](https://www.kaohoon.com/finance/848095) — ข่าวหุ้น, ไม่ยืนยันวันที่ — ข่าวเดียวกัน แหล่งที่สอง
+- [Ufund ดอกเบี้ยเท่าไหร่? ตารางผ่อน + เทียบ 9 ทางเลือกผ่อนมือถือ](https://rechargeland.com/article/knowledge/ufund-interest-rate-installment-table-compare-2569-2570.html) — Rechargeland (บทความรีวิว ไม่ใช่สำนักข่าว), ไม่ยืนยันวันที่ — ระบุ Ufund เป็นเช่าซื้อ ไม่ใช่ BNPL กำกับโดย สคบ.
+- [8 วิธีผ่อนไอโฟน ไม่มีบัตรเครดิต 2026](https://www.thairath.co.th/shopping/electronics/1000470) — ไทยรัฐ, ไม่ยืนยันวันที่ — อ้าง Shopee SPayLater วงเงินสูงสุด 100,000 บาท ผ่อนไอโฟนได้โดยไม่ใช้บัตรเครดิต
 
 ## ผ่อนเครื่องใช้ไฟฟ้า (Siamchai)
-- ไม่พบข่าว/แคมเปญใหม่ภายใน 24-72 ชม. — ชิ้นอ้างอิงที่ยืนยันวันที่ได้:
-- [ประเด็นร้อนเศรษฐกิจ 16 ก.ค. 2569](https://siamrath.co.th/economy/news/160967) — สยามรัฐ, เผยแพร่ 16 ก.ค. 2569 (ในกรอบ 24h ✅) แต่เป็น macro ไม่แตะสินเชื่อผ่อน/เครื่องใช้ไฟฟ้าโดยตรง
-- [ตลาดเครื่องใช้ไฟฟ้าไทยโต 3-5% รับหน้าร้อน+บอลโลก](https://thestandard.co/power-mall-electronics-sales-world-cup/) — THE STANDARD, เผยแพร่ 12 มิ.ย. 2569 (~1 เดือน), ตลาดรวม ~2.5 แสนล้าน [context ตลาด ไม่ใช่ข่าวใหม่]
-- [Power Buy ผ่อน 0% 4 เดือน / 0.99% 48 เดือน](https://www.aeon.co.th/aeon/promotions/power-buy-2026) — AEON, หน้าโปร evergreen
+- [ผ่อนเครื่องใช้ไฟฟ้ากับอิออน 0% หรือ 0.99% นานสูงสุด 48 เดือน ที่โลตัส](https://www.aeon.co.th/aeon/promotions/lotus-2026) — AEON (เว็บทางการ) — โปรถึง 31 ธ.ค. 2569
+- [ผ่อนเครื่องใช้ไฟฟ้าทุกชิ้น 0% 4 เดือน / 0.99% สูงสุด 48 เดือน ที่ เพาเวอร์ บาย](https://www.aeon.co.th/aeon/promotions/power-buy-2026) — AEON (เว็บทางการ) — 1 ก.ค.–31 ธ.ค. 2569
+- [ผ่อนเครื่องใช้ไฟฟ้ากับอิออน 0% นานสูงสุด 24 เดือน](https://www.aeon.co.th/aeon/promotions/electrical-appliance-2026) — AEON (เว็บทางการ) — 16 มี.ค.–31 ธ.ค. 2569
+- [โปรโมชั่นผ่อนเครื่องใช้ไฟฟ้า - กรุงศรี เฟิร์สช้อยส์](https://www.firstchoice.co.th/promotion/installment/home-appliance) — Krungsri First Choice (เว็บทางการ) — 0% สูงสุด 24 เดือน ถึง 31 ธ.ค. 69
+- [ผ่อนเครื่องใช้ไฟฟ้า ที่โลตัส ด้วยบัตรสินเชื่อโลตัส พรีเมียร์](https://www.lotussmoney.com/electric-lotuss-premier) — Lotus's Money (เว็บทางการ) — 0% สูงสุด 24 เดือน เฉพาะสินค้าร่วมรายการ
+- [สยามชัย official เครื่องใช้ไฟฟ้าดาวน์ 990 บาท](https://www.siamchaiofficial.com/promotion) — Siamchai (เว็บทางการของเราเอง, ใช้เทียบ) — ดาวน์ 0% แอร์/ทีวี/ซักผ้า/ตู้เย็น ผ่อนสูงสุด 12 เดือน ถึง 31 ธ.ค. 2569
+
+## Regulation (บริบท)
+- [ธปท.จ่อคุมเข้มเช่าซื้อรถ เปิดเฮียริ่งเพิ่มความเป็นธรรมลูกค้าถึง 24 ธ.ค.นี้](https://www.thansettakij.com/economy/674544) — ฐานเศรษฐกิจ, ไม่ยืนยันวันที่ — เฮียริ่ง 24 พ.ย.–24 ธ.ค. 2569 **เฉพาะเช่าซื้อรถยนต์/จักรยานยนต์** ไม่ใช่มือถือ
+- [แวดวงการเงิน 2 ธันวาคม 2569](https://www.naewna.com/n/todays-columns/business-columns/214243/) — แนวหน้า (คอลัมน์), 2 ธ.ค. 2569 — คอลัมน์ระบุ ธปท. จะกำกับธุรกิจเช่าซื้อ >700 บริษัทแทน สคบ. ในปี 2570 (เป็นคอลัมน์ ไม่ใช่ประกาศทางการ)
 
 ## Marketing tools / trends
-- ไม่พบฟีเจอร์/เครื่องมือที่ประกาศใหม่ภายใน 24-72 ชม. — freshest ที่ยืนยันได้:
-- [Meta Ads Updates (July 2026) changelog](https://adsuploader.com/blog/meta-ads-updates) — AdsUploader, อัปเดต 8 ก.ค. 2569: Meta เปิด Muse Image + Advantage+ creative ทยอยปล่อย
-- [Facebook/Meta updates changelog](https://socialbee.com/blog/facebook-updates/) — SocialBee, อัปเดต 8 ก.ค. 2569: Messenger sticker ชวนทักเพจ, Creator Activity dashboard
-- [Marketing Trends สัปดาห์ 6 ก.ค. 2026](https://www.b2the7.com/news-blog/marketing-trends-july-2026-geo-agentic-ads-tiktok-shop) — B2the7, เผยแพร่ 5 ก.ค. 2569 (~11 วัน): Agentic AI ads, social commerce TikTok Shop โตแรง
-- [Official Ads MCP Servers Playbook (Meta/Google/TikTok)](https://www.digitalapplied.com/blog/official-ads-mcp-servers-meta-google-tiktok-2026-playbook) — Digital Applied, เผยแพร่ 7 มิ.ย. 2569 (นอกกรอบ)
-
----
-_หมายเหตุ: WebSearch/WebFetch ไม่มี filter วันที่แม่นยำ กรองด้วยการเปิดอ่าน published date ทีละหน้า • หน้าโปร evergreen (AIS SmartPay, First Choice, Samsung Finance+, Power Buy) ไม่มีวันที่เผยแพร่ จับเป็นข่าว 24h ไม่ได้ • แนะนำ cadence ราย 3-7 วัน + snapshot baseline โปรคู่แข่งไว้เทียบ_
+- [Meta introduces new brand advertising formats across Facebook and Instagram](https://searchengineland.com/meta-introduces-new-brand-advertising-formats-across-facebook-and-instagram-496608) — Search Engine Land, ไม่ยืนยันวันที่ — Ads Super Burst, First Impression Ads (ทดสอบใน US), Reels Trending Ads
+- [Meta introduces new AI-powered tools at Advertising Week](https://www.socialmediatoday.com/news/meta-introduces-new-ai-powered-tools-at-ad-week-2026/832288/) — Social Media Today, ไม่ยืนยันวันที่ — สร้างวิดีโอจากภาพนิ่ง (GA), ขยาย Meta Ads MCP server
+- [(December 2) 2026 Meta & Facebook updates and news](https://socialbee.com/blog/meta-facebook-updates-news/) — SocialBee, อัปเดต 2 ธ.ค. 2026 — centralized campaigns (ยิง WhatsApp Ads ร่วมงบ/ครีเอทีฟเดียวกัน), Creative Diversity indicator
+- [Every Meta Ads Change in 2026 (Updated Weekly)](https://commonthreadco.com/blogs/coachs-corner/meta-ads-changes-2026) — Common Thread, ไม่ยืนยันวันที่ — tracker ระบุ Meta ตัดสิทธิ์ exclude placement รายตัว
