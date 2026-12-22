@@ -1,7 +1,7 @@
-# Sources — 2026-12-20 (Asia/Bangkok)
+# Sources — 2026-12-22 (Asia/Bangkok)
 > Research window: last 24h
 
-> ⚠️ ไม่มีแหล่งที่ผ่านการยืนยันในรอบนี้: WebFetch เปิดโดเมนข่าวไม่ได้ (network policy ของ routine บล็อก: getaddrinfo ENOTFOUND) ตามกฎจึงไม่ใส่ลิงก์ที่ยังไม่ได้ยืนยัน
+> ⚠️ ไม่มีแหล่งที่ผ่านการยืนยันในรอบนี้: WebFetch เปิดโดเมนข่าวทั้ง 5 แห่งที่ลองไม่ได้ (getaddrinfo ENOTFOUND, น่าจะไม่อยู่ใน allowed network domains) ตามกฎจึงไม่ใส่ลิงก์ที่ยังไม่ได้ยืนยัน
 
 ## ผ่อนมือถือ (VNPhone competitors)
 - ไม่มีรายการที่ยืนยันแล้ว
