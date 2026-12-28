@@ -1,4 +1,4 @@
-# Sources — 2026-12-27 (Asia/Bangkok)
+# Sources — 2026-12-28 (Asia/Bangkok)
 > Research window: last 24h
 
 > ⚠️ ไม่มีแหล่งที่ผ่านการยืนยันในรอบนี้: WebFetch เปิดเว็บทั้ง 6 โดเมนที่ลองไม่ได้ (getaddrinfo ENOTFOUND, น่าจะไม่อยู่ใน allowed network domains) ตามกฎจึงไม่ใส่ลิงก์ที่ยังไม่ได้ยืนยัน
